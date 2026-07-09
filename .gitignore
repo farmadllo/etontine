@@ -1,0 +1,24 @@
+# ===== Fichiers sensibles =====
+config/db.php
+ 
+# ===== Dependances (si tu utilises Composer plus tard) =====
+/vendor/
+ 
+# ===== Logs =====
+*.log
+ 
+# ===== Fichiers systeme =====
+.DS_Store
+Thumbs.db
+ 
+# ===== IDE =====
+.vscode/
+.idea/
+ 
+# ===== Cache / fichiers temporaires =====
+*.tmp
+*.cache
+ 
+# ===== Fichiers de test locaux =====
+test.php
+ 
